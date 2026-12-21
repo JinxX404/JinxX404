@@ -14,7 +14,7 @@ The first merged draft (variants A+B+C) had the right ingredients but read like 
 2. **Static hero, tiny on mobile.** The banner text shrank to illegibility on phones and nothing moved.
 3. **Tables for everything.** Project and skill tables overflowed on small screens and flattened the work into rows.
 4. **Generic proof.** Third-party stat badges that can break, rate-limit, or disappear — and say nothing specific.
-5. **Arabic as an afterthought.** A token line instead of a real bilingual section for half the audience.
+5. **Wrong location.** The draft named the wrong city; the profile is based in Assiut, Egypt.
 6. **No interactivity.** A wall of text with no reason to click, expand, or explore.
 
 ## What changed in the 2027 pass
@@ -24,7 +24,6 @@ The first merged draft (variants A+B+C) had the right ingredients but read like 
 - **Self-owned stats** — `scripts/generate_stats.py` queries the GitHub GraphQL API and renders `assets/stats-light.svg` / `stats-dark.svg`; `.github/workflows/stats.yml` refreshes them daily and commits back. No badge service in the render path.
 - **Contribution snake** — `.github/workflows/snake.yml` (Platane/snk) generates light + dark snakes daily and publishes them to the orphan `output` branch.
 - **Interactive details** — `whoami` terminal, architecture decisions, toolbox, more projects, 2027 roadmap checklist and FAQ all live behind `<details>` so the page scans in seconds but rewards clicking.
-- **Real bilingual polish** — full Arabic section with `dir="rtl"`, its own roadmap and contact block, plus an EN · عربي chip in the hero.
 - **Zero demo notices, zero tables** in the README.
 
 ## Maintenance
