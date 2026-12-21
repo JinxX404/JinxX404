@@ -1,6 +1,6 @@
-# Generates the contribution snake (light + dark) and publishes it to the
-# orphan `output` branch, so the profile README never depends on a
-# third-party image service at render time.
+# Generates the contribution snake (light + dark, brand colors) and
+# publishes it to the orphan `output` branch, so the profile README
+# never depends on a third-party image service at render time.
 name: Contribution snake
 
 on:
@@ -28,8 +28,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23ff6b35&color_dots=%23f0e4cf,%23ffe3c7,%23ffb703,%23ff6b35,%23c8501b
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ff8a5c&color_dots=%23161b22,%2326334d,%230e9594,%232dd4bf,%23a7f3ea
 
       - name: Publish to the output branch
         env:
