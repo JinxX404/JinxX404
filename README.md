@@ -1,127 +1,87 @@
-<h1 align="center">Hi, I'm Moataz Mohammed</h1>
-<h3 align="center">Full-Stack .NET Developer</h3>
-
 <p align="center">
-  Passionate about building scalable web applications, clean backend architectures, and modern full-stack experiences.
+  <img src="assets/full-03/hero.svg" alt="Terminal window: moataz@assiut, full-stack .NET developer" width="100%" />
 </p>
 
----
+```console
+$ whoami
+moataz-mohammed
+full-stack .NET developer
+$ pwd
+/egypt/assiut
+remote: worldwide
+$ uptime
+2+ years building
+freelance since 2026-03
+```
 
-## Current Focus
+## `$ cat about.txt`
 
-- Building scalable backend systems with ASP.NET Core
-- Designing clean and maintainable architectures
-- Improving system design and database optimization skills
-- Exploring modern frontend ecosystems with React and Next.js
-- Working on freelance and personal products
+I build complete products: ASP.NET Core APIs with clean boundaries, Angular / Next.js interfaces that respect the user, and deployments that survive launch day. Eleven projects shipped so far — marketplaces, learning systems, commerce, and bilingual client sites that are live and earning their keep.
 
----
+## `$ ls projects/`
 
-## Tech Stack
+```text
+mostashar/       AI legal market  2026
+academix-lms/    learning system  2026
+booknest/        bookstore        2025
+smart-exam/      exam system      2026
+jobtracker-ai/   AI job tracking  2026
+freelance-brain/ knowledge sys.   2026
+blog-cms/        blog + admin     2026
+client-sites/    4 bilingual      2026
+  rainbow-kidz · power-saving
+  lamsa-printing · takamul
+```
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,react,nextjs,angular,ts,js,postgres,mysql,redis,docker,git" />
-</p>
+Public source worth a look: [Learning_Management_System_LMS](https://github.com/JinxX404/Learning_Management_System_LMS) · [ITI-examination-system](https://github.com/JinxX404/ITI-examination-system) · [SmartCourt](https://github.com/JinxX404/SmartCourt) · [E-Commerce](https://github.com/JinxX404/E-Commerce) · [ProblemSolving_Solutions](https://github.com/JinxX404/ProblemSolving_Solutions)
 
----
+Screenshots and write-ups for all 11: [moatazz.site/#projects](https://moatazz.site/#projects)
 
-## Interests & Focus
+## `$ ./stack --list`
 
-<table>
-<tr>
-<td valign="top" width="50%">
+```text
+backend   C# · ASP.NET Core · EF Core
+          Web API · SignalR
+frontend  Angular · React · Next.js
+          TypeScript · Tailwind
+data      SQL Server · PostgreSQL
+design    Clean Arch. · CQRS · JWT
+ship      Docker · Azure · VPS
+          caching · SEO · analytics
+```
 
-### Backend & Architecture
+## `$ git log --oneline education`
 
-I enjoy building backend systems that are clean, scalable, and maintainable.
+```text
+a1b2c3d ITI 9-month .NET (2025-26)
+d4e5f6a DEPI .NET track (2025)
+789abcd B.Sc. IT, EELU (2021-25)
+        GPA 3.74 · ranked 4th
+```
 
-Areas I focus on:
-- API architecture
-- Authentication systems
-- Database design
-- System scalability
-- Performance optimization
-- Real-time communication
+## `$ ./stats.json`
 
-</td>
+```json
+{
+  "projects_shipped": 11,
+  "experience_years": "2+",
+  "happy_clients": "5+",
+  "gpa": 3.74,
+  "class_rank": 4,
+  "based_in": "Assiut, Egypt",
+  "available": true
+}
+```
 
-<td valign="top" width="50%">
+## `$ ./contact --hire`
 
-### Product Development
+- Portfolio — [moatazz.site](https://moatazz.site)
+- Email — [moatazmuhammedmuhammed@gmail.com](mailto:moatazmuhammedmuhammed@gmail.com)
+- LinkedIn — [moatazxi](https://www.linkedin.com/in/moatazxi)
+- WhatsApp — [+20 11 3378 9572](https://wa.me/201133789572)
+- LeetCode — [moatazxi7](https://leetcode.com/u/moatazxi7/)
 
-I like turning ideas into polished full-stack products with strong user and developer experiences.
-
-Projects I enjoy building:
-- SaaS applications
-- CMS platforms
-- Dashboards & admin panels
-- Learning platforms
-- Developer tools
-- Modern web applications
-
-</td>
-</tr>
-</table>
-
----
-
-## Selected Projects
-
-### Learning Management System
-
-Full-stack LMS built with ASP.NET Core MVC and SQL Server.
-
-Features included role-based access control, grading workflows, dashboards, and advanced reporting.
-
----
-
-### BookNest
-
-A scalable Goodreads-inspired backend platform built using Django, PostgreSQL, Redis, and Docker.
-
-Focused on API architecture, caching, and background processing.
-
----
-
-### Portfolio Platform + CMS
-
-Modern portfolio system with a custom admin dashboard and dynamic content management.
-
-Built using React, Supabase, PostgreSQL, and Tailwind CSS.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JinxX404&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JinxX404&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JinxX404&theme=tokyonight" />
-</p>
-
----
-
-## Find Me Around The Web
-
-<p align="center">
-  <a href="mailto:moatazmuhammedmuhammed@gmail.com">Email</a>
-  ·
-  <a href="https://moatazportfolio.netlify.app">Portfolio</a>
-  ·
-  <a href="https://github.com/JinxX404">GitHub</a>
-  ·
-  <a href="https://linkedin.com/in/moatazxi">LinkedIn</a>
-  ·
-  <a href="https://mostaql.com/u/MoatazXI">Mostaql</a>
-  ·
-  <a href="https://drive.google.com/drive/folders/1CYf_oAuxTtmq6G5aWUlogR9KsP7o4Ikv?usp=sharing">Resume</a>
-</p>
-
----
-
-<p align="center">
-  <sub>Focused on growth, consistency, and building better software.</sub>
-</p>
+```console
+$ exit
+# the prompt is always open.
+```
