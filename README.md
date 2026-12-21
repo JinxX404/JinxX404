@@ -1,127 +1,60 @@
-<h1 align="center">Hi, I'm Moataz Mohammed</h1>
-<h3 align="center">Full-Stack .NET Developer</h3>
-
 <p align="center">
-  Passionate about building scalable web applications, clean backend architectures, and modern full-stack experiences.
+  <img src="assets/full-04/hero.svg" alt="Timeline from 2021 to 2026 — Moataz Mohammed, Assiut" width="100%" />
 </p>
 
----
+# Moataz Mohammed — the road so far
 
-## Current Focus
-
-- Building scalable backend systems with ASP.NET Core
-- Designing clean and maintainable architectures
-- Improving system design and database optimization skills
-- Exploring modern frontend ecosystems with React and Next.js
-- Working on freelance and personal products
+Full-stack .NET developer in **Assiut, Egypt**. This profile is organised the way the work actually happened: chronologically. Education, training, products, and clients on one line.
 
 ---
 
-## Tech Stack
+### 2021 — The foundation
+Started a B.Sc. in Information Technology at the Egyptian E-Learning University. Four years of computer science, databases, and software engineering — finished **ranked 4th in class with a 3.74 GPA**.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,react,nextjs,angular,ts,js,postgres,mysql,redis,docker,git" />
-</p>
+### 2025 — First products, serious training
+- **BookNest** — a bookstore platform with catalogue, cart, and checkout. The first build where design and commerce had to agree.
+- **DEPI** — Digital Egypt Pioneers Initiative, .NET development track (Jun – Dec 2025).
+- **ITI** — began the 9-month Professional Training Program in full-stack .NET (Oct 2025).
 
----
+### 2026 — The shipping year
+The catalogue filled up fast:
 
-## Interests & Focus
+| When | Shipped |
+| --- | --- |
+| 2026 | **Mostashar** — AI legal marketplace |
+| 2026 | **Academix** — learning management system |
+| 2026 | **Smart Exam** — examination system |
+| 2026 | **JobTracker AI** — AI job tracking |
+| 2026 | **Freelance Brain** — freelance knowledge system |
+| 2026 | **Blog + Admin CMS** — publishing platform |
+| 2026 | **Rainbow Kidz · Power Saving Systems** — bilingual client sites |
+| 2026 | **Lamsa Printing · Takamul Security** — bilingual client sites |
 
-<table>
-<tr>
-<td valign="top" width="50%">
+### Mar 2026 — Freelance practice opens
+Since March 2026: bilingual business websites and product builds for clients, end to end — headless WordPress with Next.js where content matters, ASP.NET Core and Angular where applications matter, plus deployment hardening, caching, SEO, and analytics on every launch.
 
-### Backend & Architecture
-
-I enjoy building backend systems that are clean, scalable, and maintainable.
-
-Areas I focus on:
-- API architecture
-- Authentication systems
-- Database design
-- System scalability
-- Performance optimization
-- Real-time communication
-
-</td>
-
-<td valign="top" width="50%">
-
-### Product Development
-
-I like turning ideas into polished full-stack products with strong user and developer experiences.
-
-Projects I enjoy building:
-- SaaS applications
-- CMS platforms
-- Dashboards & admin panels
-- Learning platforms
-- Developer tools
-- Modern web applications
-
-</td>
-</tr>
-</table>
+### Aug 2026 — ITI complete
+Nine months of professional full-stack .NET training, done — with Smart Exam and Academix as proof of work. Public code: [LMS](https://github.com/JinxX404/Learning_Management_System_LMS) · [Examination system](https://github.com/JinxX404/ITI-examination-system) · [SmartCourt](https://github.com/JinxX404/SmartCourt)
 
 ---
 
-## Selected Projects
+## Milestones at a glance
 
-### Learning Management System
+| Milestone | Count |
+| --- | --- |
+| Projects shipped | **11** |
+| Years building | **2+** |
+| Happy clients | **5+** |
+| GPA / class rank | **3.74 / 4th** |
 
-Full-stack LMS built with ASP.NET Core MVC and SQL Server.
+## What the years taught me
 
-Features included role-based access control, grading workflows, dashboards, and advanced reporting.
+C# and ASP.NET Core for the back end, EF Core and SQL Server for data, Angular and Next.js for interfaces, Clean Architecture and CQRS when the domain is complex enough to deserve them, Docker and Azure to ship. The stack changed less than the judgement did: boundaries first, then code.
 
----
+## Next stop — yours?
 
-### BookNest
+Available for freelance builds and full-time roles, remote from Assiut to anywhere.
 
-A scalable Goodreads-inspired backend platform built using Django, PostgreSQL, Redis, and Docker.
+[Portfolio](https://moatazz.site) · [Email](mailto:moatazmuhammedmuhammed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/moatazxi) · [WhatsApp](https://wa.me/201133789572) · [LeetCode](https://leetcode.com/u/moatazxi7/)
 
-Focused on API architecture, caching, and background processing.
-
----
-
-### Portfolio Platform + CMS
-
-Modern portfolio system with a custom admin dashboard and dynamic content management.
-
-Built using React, Supabase, PostgreSQL, and Tailwind CSS.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JinxX404&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JinxX404&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JinxX404&theme=tokyonight" />
-</p>
-
----
-
-## Find Me Around The Web
-
-<p align="center">
-  <a href="mailto:moatazmuhammedmuhammed@gmail.com">Email</a>
-  ·
-  <a href="https://moatazportfolio.netlify.app">Portfolio</a>
-  ·
-  <a href="https://github.com/JinxX404">GitHub</a>
-  ·
-  <a href="https://linkedin.com/in/moatazxi">LinkedIn</a>
-  ·
-  <a href="https://mostaql.com/u/MoatazXI">Mostaql</a>
-  ·
-  <a href="https://drive.google.com/drive/folders/1CYf_oAuxTtmq6G5aWUlogR9KsP7o4Ikv?usp=sharing">Resume</a>
-</p>
-
----
-
-<p align="center">
-  <sub>Focused on growth, consistency, and building better software.</sub>
-</p>
+<sub>2021 → 2026, still shipping. Full project stories at moatazz.site.</sub>
