@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Moataz Mohammed">
+  <rect width="1200" height="420" fill="#F7F0E4"/>
+  <rect x="70" y="60" width="90" height="14" fill="#E85D1F"/>
+  <text x="66" y="205" font-family="Arial, sans-serif" font-weight="bold" font-size="118" letter-spacing="-2" fill="#1A1714">MOATAZ</text>
+  <text x="66" y="322" font-family="Arial, sans-serif" font-weight="bold" font-size="118" letter-spacing="-2" fill="#1A1714">MOHAMMED<tspan fill="#E85D1F">.</tspan></text>
+  <text x="1120" y="100" text-anchor="end" font-family="Arial, sans-serif" font-size="26" fill="#1A1714">.NET</text>
+  <text x="1120" y="140" text-anchor="end" font-family="Arial, sans-serif" font-size="26" fill="#1A1714">ASSIUT</text>
+  <text x="1120" y="180" text-anchor="end" font-family="Arial, sans-serif" font-size="26" fill="#E85D1F">2026</text>
+</svg>
