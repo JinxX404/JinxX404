@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Timeline">
+  <rect width="1200" height="420" fill="#F7F0E4"/>
+  <text x="70" y="96" font-family="Georgia, serif" font-weight="bold" font-size="64" fill="#1A1714">Moataz Mohammed</text>
+  <text x="72" y="150" font-family="Arial, sans-serif" font-size="28" letter-spacing="2" fill="#E85D1F">FULL-STACK .NET · ASSIUT, EGYPT</text>
+  <line x1="90" y1="290" x2="1110" y2="290" stroke="#1A1714" stroke-width="4"/>
+  <g font-family="Arial, sans-serif" font-size="24" fill="#1A1714" text-anchor="middle">
+    <circle cx="150" cy="290" r="16" fill="#E85D1F"/><text x="150" y="250" font-weight="bold">2021</text><text x="150" y="345">B.Sc. IT</text>
+    <circle cx="430" cy="290" r="16" fill="#1A1714"/><text x="430" y="250" font-weight="bold">2025</text><text x="430" y="345">DEPI · ITI begins</text>
+    <circle cx="710" cy="290" r="16" fill="#E85D1F"/><text x="710" y="250" font-weight="bold">2026</text><text x="710" y="345">11 projects ship</text>
+    <circle cx="1010" cy="290" r="16" fill="#1A1714"/><text x="1010" y="250" font-weight="bold">NOW</text><text x="1010" y="345">Freelance · remote</text>
+  </g>
+</svg>
