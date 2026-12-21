@@ -1,127 +1,89 @@
-<h1 align="center">Hi, I'm Moataz Mohammed</h1>
-<h3 align="center">Full-Stack .NET Developer</h3>
+<p align="center">
+  <img src="assets/full-01/hero.svg" alt="The Moataz Journal — Moataz Mohammed, full-stack .NET developer in Assiut, Egypt" width="100%" />
+</p>
 
 <p align="center">
-  Passionate about building scalable web applications, clean backend architectures, and modern full-stack experiences.
+  <a href="https://moatazz.site">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/moatazxi">LinkedIn</a> ·
+  <a href="mailto:moatazmuhammedmuhammed@gmail.com">Email</a> ·
+  <a href="https://wa.me/201133789572">WhatsApp</a>
 </p>
 
 ---
 
-## Current Focus
+## The lead story
 
-- Building scalable backend systems with ASP.NET Core
-- Designing clean and maintainable architectures
-- Improving system design and database optimization skills
-- Exploring modern frontend ecosystems with React and Next.js
-- Working on freelance and personal products
+**ASSIUT, EGYPT —** Moataz Mohammed builds complete web products, from the database schema to the last pixel of the interface. His home ground is the .NET ecosystem — ASP.NET Core APIs, Entity Framework Core, and SQL Server — paired with Angular, React, and Next.js front ends that stay fast under real traffic.
 
----
+For the past two years that work has shipped: **11 projects**, client websites in production, and systems for legal services, education, commerce, and security. Since March 2026 he has worked freelance, taking bilingual business sites from brief to deployed, hardened, search-ready product.
 
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,react,nextjs,angular,ts,js,postgres,mysql,redis,docker,git" />
-</p>
+> "Clean architecture is not a diagram. It is what lets the next feature land without breaking the last one."
 
 ---
 
-## Interests & Focus
+## By the numbers
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### Backend & Architecture
-
-I enjoy building backend systems that are clean, scalable, and maintainable.
-
-Areas I focus on:
-- API architecture
-- Authentication systems
-- Database design
-- System scalability
-- Performance optimization
-- Real-time communication
-
-</td>
-
-<td valign="top" width="50%">
-
-### Product Development
-
-I like turning ideas into polished full-stack products with strong user and developer experiences.
-
-Projects I enjoy building:
-- SaaS applications
-- CMS platforms
-- Dashboards & admin panels
-- Learning platforms
-- Developer tools
-- Modern web applications
-
-</td>
-</tr>
-</table>
+| Figure | What it means |
+| --- | --- |
+| **11** | Projects shipped across product and client work |
+| **2+ years** | Building full-stack web applications |
+| **5+** | Happy clients, from brief to launch |
+| **3.74** | Bachelor's GPA — ranked 4th in his class |
+| **9 months** | ITI Professional Training Program, .NET track |
 
 ---
 
-## Selected Projects
+## Front page: selected work
 
-### Learning Management System
+### 1. Mostashar — AI Legal Marketplace · 2026
+A marketplace connecting people with legal help, with AI-assisted intake and matching. The most ambitious build in the catalogue: multi-role accounts, service discovery, and a product surface designed for trust.
 
-Full-stack LMS built with ASP.NET Core MVC and SQL Server.
+### 2. Academix — Learning Management System · 2026
+Courses, enrolment, and learning progress in one system. The public codebase lives in [Learning_Management_System_LMS](https://github.com/JinxX404/Learning_Management_System_LMS).
 
-Features included role-based access control, grading workflows, dashboards, and advanced reporting.
+### 3. BookNest — Bookstore Platform · 2025
+Catalogue, cart, and checkout for readers — a commerce build where the reading experience and the buying experience had to feel like one product.
 
----
-
-### BookNest
-
-A scalable Goodreads-inspired backend platform built using Django, PostgreSQL, Redis, and Docker.
-
-Focused on API architecture, caching, and background processing.
+### 4. Smart Exam — Examination System · 2026
+Timed exams, question banks, and results, built during ITI training. Source: [ITI-examination-system](https://github.com/JinxX404/ITI-examination-system).
 
 ---
 
-### Portfolio Platform + CMS
+## The full index
 
-Modern portfolio system with a custom admin dashboard and dynamic content management.
+| Project | Year | Beat |
+| --- | --- | --- |
+| JobTracker AI | 2026 | AI-assisted job application tracking |
+| Freelance Brain | 2026 | A second brain for freelance work |
+| Personal Blog + Admin CMS | 2026 | Publishing with a custom admin panel |
+| Rainbow Kidz | 2026 | Bilingual nursery website |
+| Power Saving Systems | 2026 | Smart-home energy company site |
+| Lamsa Printing | 2026 | Bilingual printing company site |
+| Takamul Security | 2026 | Bilingual security company site |
+| SmartCourt | — | Public C# project on GitHub |
 
-Built using React, Supabase, PostgreSQL, and Tailwind CSS.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JinxX404&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JinxX404&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JinxX404&theme=tokyonight" />
-</p>
+Every project above is documented, with screenshots and stack notes, at [moatazz.site](https://moatazz.site/#projects).
 
 ---
 
-## Find Me Around The Web
+## The toolbox, in prose
 
-<p align="center">
-  <a href="mailto:moatazmuhammedmuhammed@gmail.com">Email</a>
-  ·
-  <a href="https://moatazportfolio.netlify.app">Portfolio</a>
-  ·
-  <a href="https://github.com/JinxX404">GitHub</a>
-  ·
-  <a href="https://linkedin.com/in/moatazxi">LinkedIn</a>
-  ·
-  <a href="https://mostaql.com/u/MoatazXI">Mostaql</a>
-  ·
-  <a href="https://drive.google.com/drive/folders/1CYf_oAuxTtmq6G5aWUlogR9KsP7o4Ikv?usp=sharing">Resume</a>
-</p>
+On the back end: **C# and ASP.NET Core** Web APIs, Entity Framework Core, SQL Server and PostgreSQL, JWT authentication, SignalR for real-time features, and Clean Architecture with CQRS where the domain earns it. On the front end: **Angular and TypeScript** for application work, **Next.js and React** for content and commerce, Tailwind CSS for speed. Around both: Docker, Azure, Git, and the unglamorous essentials — caching, SEO, analytics, and deployment hardening on a VPS.
 
 ---
 
-<p align="center">
-  <sub>Focused on growth, consistency, and building better software.</sub>
-</p>
+## Education & training
+
+- **ITI — Professional Training Program (9 months)**, Full-Stack .NET · Oct 2025 – Aug 2026
+- **DEPI — Digital Egypt Pioneers Initiative**, .NET Development · Jun – Dec 2025
+- **B.Sc. Information Technology**, Egyptian E-Learning University · 2021 – 2025 · GPA 3.74, ranked 4th
+
+---
+
+## Classifieds
+
+> **Available for work.** Full-stack .NET development, freelance product builds, and bilingual business websites. Based in **Assiut, Egypt**; working remotely with clients everywhere.
+>
+> Portfolio: [moatazz.site](https://moatazz.site) · Email: [moatazmuhammedmuhammed@gmail.com](mailto:moatazmuhammedmuhammed@gmail.com) · WhatsApp: [+20 11 3378 9572](https://wa.me/201133789572) · LeetCode: [moatazxi7](https://leetcode.com/u/moatazxi7/)
+
+<p align="center"><sub>Set in paper, ink, and orange — after moatazz.site. No badges were harmed in this edition.</sub></p>
