@@ -1,49 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Moataz Mohammed — Full-Stack Developer in Assiut, Egypt">
-  <title>Moataz Mohammed — Full-Stack Developer</title>
-  <desc>Animated dark profile hero. Name, role and a ship.ts console panel, fully inside the frame.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"><animate attributeName="stop-color" values="#0b1220;#101a2e;#0b1220" dur="9s" repeatCount="indefinite"/></stop>
-      <stop offset="1" stop-color="#1a1430"><animate attributeName="stop-color" values="#1a1430;#241a3d;#1a1430" dur="9s" repeatCount="indefinite"/></stop>
-    </linearGradient>
-    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.4" fill="#26334d"/></pattern>
-    <clipPath id="typeClip"><rect x="66" y="238" width="700" height="44"><animate attributeName="width" values="0;700;700;0" keyTimes="0;0.32;0.88;1" dur="11s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="tickerClip"><rect x="0" y="398" width="1200" height="42"/></clipPath>
-  </defs>
-  <rect width="1200" height="440" rx="26" fill="url(#bg)"/>
-  <rect width="1200" height="440" rx="26" fill="url(#dots)" opacity="0.8"/>
-  <rect x="1" y="1" width="1198" height="438" rx="25" fill="none" stroke="#33415c" stroke-width="2"/>
-  <g font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
-    <circle cx="72" cy="52" r="8" fill="#ff8a5c"/><circle cx="100" cy="52" r="8" fill="#ffb703"/><circle cx="128" cy="52" r="8" fill="#2dd4bf"/>
-    <text x="152" y="60" font-family="ui-monospace, Consolas, monospace" font-size="19" fill="#8fa3bd">moataz@github:~/profile-2027</text>
-    <circle cx="984" cy="52" r="7" fill="#2dd4bf"><animate attributeName="r" values="6;9;6" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.5;1" dur="2.2s" repeatCount="indefinite"/></circle>
-    <text x="1002" y="60" font-size="19" font-weight="600" fill="#f4f1ea">open to build</text>
-    <text x="68" y="128" font-size="21" font-weight="700" letter-spacing="4" fill="#ff8a5c">FULL-STACK DEVELOPER · ASSIUT, EGYPT</text>
-    <text x="64" y="202" font-size="68" font-weight="800" letter-spacing="-1" fill="#f4f1ea">Moataz Mohammed</text>
-    <path d="M68 220 H712" stroke="#ff8a5c" stroke-width="7" stroke-linecap="round" stroke-dasharray="644" stroke-dashoffset="644"><animate attributeName="stroke-dashoffset" values="644;0;0" keyTimes="0;0.28;1" dur="8s" repeatCount="indefinite"/></path>
-    <g clip-path="url(#typeClip)"><text x="68" y="272" font-size="29" font-weight="600" fill="#c9d6e8">I build learning, commerce &amp; booking platforms.</text></g>
-    <rect x="70" y="246" width="4" height="34" fill="#ff8a5c"><animate attributeName="x" values="70;752;752;70" keyTimes="0;0.32;0.88;1" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
-    <text x="68" y="316" font-size="22" fill="#9fb0c3">Angular · ASP.NET Core · SQL Server</text>
-    <text x="68" y="350" font-size="22" fill="#9fb0c3">Clean architecture, real products.</text>
-    <g>
-      <rect x="836" y="96" width="296" height="272" rx="20" fill="#0d1526" stroke="#33415c" stroke-width="2"/>
-      <path d="M836 116 a20 20 0 0 1 20-20 h256 a20 20 0 0 1 20 20 v24 h-296 z" fill="#16233c"/>
-      <circle cx="862" cy="118" r="6" fill="#ff8a5c"/><circle cx="884" cy="118" r="6" fill="#ffb703"/><circle cx="906" cy="118" r="6" fill="#2dd4bf"/>
-      <text x="1112" y="125" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="16" fill="#9fb0c3">ship.ts</text>
-      <g font-family="ui-monospace, Consolas, monospace" font-size="16">
-        <text x="862" y="176" fill="#ff8a5c" opacity="1">const dev = {<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.12;1" dur="8s" repeatCount="indefinite"/></text>
-        <text x="886" y="204" fill="#f4f1ea" opacity="1">stack: ["Angular",<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16;0.28;1" dur="8s" repeatCount="indefinite"/></text>
-        <text x="910" y="230" fill="#f4f1ea" opacity="1">"ASP.NET Core"],<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.28;0.4;1" dur="8s" repeatCount="indefinite"/></text>
-        <text x="886" y="258" fill="#f4f1ea" opacity="1">focus: "real products",<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4;0.52;1" dur="8s" repeatCount="indefinite"/></text>
-        <text x="886" y="286" fill="#2dd4bf" opacity="1">ships: true<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.52;0.64;1" dur="8s" repeatCount="indefinite"/></text>
-        <text x="862" y="314" fill="#ff8a5c" opacity="1">};<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.64;0.76;1" dur="8s" repeatCount="indefinite"/></text>
-      </g>
-      <circle cx="1072" cy="332" r="24" fill="none" stroke="#ff8a5c" stroke-width="3" stroke-dasharray="8 9"><animateTransform attributeName="transform" type="rotate" from="0 1072 332" to="360 1072 332" dur="14s" repeatCount="indefinite"/></circle>
-      <text x="1072" y="341" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#f4f1ea">&lt;/&gt;</text>
-    </g>
-    <g clip-path="url(#tickerClip)">
-      <rect x="0" y="398" width="1200" height="42" fill="#0d1526"/>
-      <text y="427" font-size="19" font-weight="700" letter-spacing="3" fill="#ffb703">BUILD · SHIP · MEASURE · REFACTOR · DOCUMENT · BUILD · SHIP · MEASURE · REFACTOR · DOCUMENT ·<animateTransform attributeName="transform" type="translate" values="24 0;-560 0" dur="18s" repeatCount="indefinite"/></text>
-    </g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Moataz Mohammed — Full-Stack Developer in Assiut, Egypt, dashboard design">
+<title>Moataz Mohammed — Full-Stack Developer (dashboard dark)</title><desc>Dashboard dark hero. Name fully visible, ship.ts wrapped inside panel, no skill pills.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1"/></pattern>
+<clipPath id="typeClip"><rect x="66" y="238" width="700" height="44"><animate attributeName="width" values="0;700;700;0" keyTimes="0;0.32;0.88;1" dur="11s" repeatCount="indefinite"/></rect></clipPath><clipPath id="tickerClip"><rect x="0" y="398" width="1200" height="42"/></clipPath></defs>
+<rect width="1200" height="440" rx="20" fill="#0b1120"/><rect width="1200" height="440" rx="20" fill="url(#grid)"/>
+<rect x="48" y="84" width="760" height="284" rx="16" fill="#111c30" stroke="#334155" stroke-width="2"/>
+<g font-family="'Segoe UI', system-ui, sans-serif">
+<text x="68" y="56" font-family="ui-monospace, Consolas, monospace" font-size="18" fill="#94a3b8">moataz@github:~/dashboard</text>
+<circle cx="984" cy="50" r="7" fill="#2dd4bf"/><text x="1002" y="57" font-size="18" font-weight="600" fill="#f1f5f9">open to build</text>
+<text x="68" y="128" font-size="20" font-weight="700" letter-spacing="4" fill="#2dd4bf">DASHBOARD · ASSIUT, EGYPT</text>
+<text x="64" y="202" font-size="64" font-weight="800" letter-spacing="-1" fill="#f8fafc">Moataz Mohammed</text>
+<path d="M68 220 H712" stroke="#2dd4bf" stroke-width="7" stroke-linecap="round"/>
+<g clip-path="url(#typeClip)"><text x="68" y="272" font-size="28" font-weight="600" fill="#cbd5e1">I build learning, commerce &amp; booking platforms.</text></g>
+<text x="68" y="316" font-size="22" fill="#94a3b8">Angular · ASP.NET Core · SQL Server</text>
+<text x="68" y="350" font-size="22" fill="#94a3b8">Clean architecture, real products.</text>
+<g><rect x="836" y="96" width="296" height="272" rx="16" fill="#020617" stroke="#334155" stroke-width="2"/><path d="M836 112 a16 16 0 0 1 16-16 h264 a16 16 0 0 1 16 16 v28 h-296 z" fill="#1e293b"/>
+<circle cx="862" cy="118" r="6" fill="#f87171"/><circle cx="884" cy="118" r="6" fill="#fbbf24"/><circle cx="906" cy="118" r="6" fill="#2dd4bf"/>
+<text x="1112" y="125" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="16" fill="#94a3b8">ship.ts</text>
+<g font-family="ui-monospace, Consolas, monospace" font-size="16"><text x="862" y="176" fill="#2dd4bf">const dev = {</text><text x="886" y="204" fill="#f1f5f9">stack: ["Angular",</text><text x="910" y="230" fill="#f1f5f9">"ASP.NET Core"],</text><text x="886" y="258" fill="#f1f5f9">focus: "real products",</text><text x="886" y="286" fill="#2dd4bf">ships: true</text><text x="862" y="314" fill="#2dd4bf">};</text></g>
+<text x="1072" y="341" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#f1f5f9">&lt;/&gt;</text></g>
+<g clip-path="url(#tickerClip)"><rect x="0" y="398" width="1200" height="42" fill="#020617"/><text y="427" font-size="19" font-weight="700" letter-spacing="3" fill="#2dd4bf">STATUS: SHIPPING · BUILD · MEASURE · REFACTOR · STATUS: SHIPPING · BUILD ·<animateTransform attributeName="transform" type="translate" values="24 0;-560 0" dur="18s" repeatCount="indefinite"/></text></g>
+</g></svg>
