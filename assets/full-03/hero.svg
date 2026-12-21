@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Terminal">
+  <rect width="1200" height="420" fill="#F7F0E4"/>
+  <rect x="60" y="48" width="1080" height="324" rx="18" fill="#1A1714"/>
+  <circle cx="112" cy="96" r="13" fill="#E85D1F"/><circle cx="152" cy="96" r="13" fill="#F7F0E4"/><circle cx="192" cy="96" r="13" fill="#8A7B66"/>
+  <text x="600" y="106" text-anchor="middle" font-family="Consolas, monospace" font-size="24" fill="#CBBFA8">moataz@assiut: ~/portfolio</text>
+  <text x="112" y="182" font-family="Consolas, monospace" font-size="34" fill="#E85D1F">$ whoami</text>
+  <text x="112" y="240" font-family="Consolas, monospace" font-weight="bold" font-size="52" fill="#F7F0E4">Moataz Mohammed</text>
+  <text x="112" y="298" font-family="Consolas, monospace" font-size="30" fill="#CBBFA8">full-stack .NET developer · Assiut, Egypt</text>
+  <text x="112" y="348" font-family="Consolas, monospace" font-size="28" fill="#E85D1F">$ ./ship --projects 11</text>
+  <rect x="520" y="326" width="16" height="30" fill="#F7F0E4"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</svg>
