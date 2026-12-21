@@ -136,7 +136,7 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JinxX404&theme=tokyo-night&hide_border=true" alt="Contribution activity graph for JinxX404" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JinxX404&layout=compact&hide_border=true&bg_color=0a1030&title_color=7dd3fc&text_color=e2e8f0" alt="Most used languages for JinxX404" height="165" />
 </p>
 
 ## Permissions I run with
