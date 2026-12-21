@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="The Moataz Journal">
+  <rect width="1200" height="420" fill="#F7F0E4"/>
+  <rect x="28" y="28" width="1144" height="364" fill="none" stroke="#1A1714" stroke-width="3"/>
+  <line x1="28" y1="92" x2="1172" y2="92" stroke="#1A1714" stroke-width="2"/>
+  <line x1="28" y1="340" x2="1172" y2="340" stroke="#E85D1F" stroke-width="6"/>
+  <text x="60" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="4" fill="#1A1714">ASSIUT · EGYPT</text>
+  <text x="1140" y="72" text-anchor="end" font-family="Georgia, serif" font-size="24" letter-spacing="4" fill="#E85D1F">EST. 2024</text>
+  <text x="600" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="84" fill="#1A1714">The Moataz Journal</text>
+  <text x="600" y="252" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#3A332B">Moataz Mohammed — Full-Stack .NET Developer</text>
+  <text x="600" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="3" fill="#E85D1F">11 PROJECTS SHIPPED · REMOTE, WORLDWIDE</text>
+  <text x="60" y="378" font-family="Arial, sans-serif" font-size="20" fill="#1A1714">moatazz.site</text>
+  <text x="1140" y="378" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#1A1714">Vol. 01 — The Editorial Edition</text>
+</svg>
