@@ -74,16 +74,16 @@ open to build — freelance & product work
 ## 🚀 Featured work
 
 <p align="center">
-  <a href="https://github.com/JinxX404/SmartCourt"><img src="assets/projects/smartcourt.svg" width="400" alt="SmartCourt — court booking platform"></a>
-  <a href="https://github.com/JinxX404/Learning_Management_System_LMS"><img src="assets/projects/lms.svg" width="400" alt="Learning Management System"></a>
+  <a href="https://github.com/JinxX404/SmartCourt"><img src="assets/projects/smartcourt.svg" width="49%" alt="SmartCourt — court booking platform"></a>
+  <a href="https://github.com/JinxX404/Learning_Management_System_LMS"><img src="assets/projects/lms.svg" width="49%" alt="Learning Management System"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/JinxX404/E-Commerce"><img src="assets/projects/ecommerce.svg" width="400" alt="E-Commerce platform"></a>
-  <a href="https://github.com/JinxX404/ITI-examination-system"><img src="assets/projects/examination.svg" width="400" alt="ITI Examination System"></a>
+  <a href="https://github.com/JinxX404/E-Commerce"><img src="assets/projects/ecommerce.svg" width="49%" alt="E-Commerce platform"></a>
+  <a href="https://github.com/JinxX404/ITI-examination-system"><img src="assets/projects/examination.svg" width="49%" alt="ITI Examination System"></a>
 </p>
 
-<p align="center"><sub>Tap a card to open the repo. Cards are hand-built SVGs in <a href="assets/projects">assets/projects</a> — they stay crisp in light, dark and on mobile.</sub></p>
+<p align="center"><sub>Open a card to visit the repo. Cards are hand-built SVGs in <a href="assets/projects">assets/projects</a> — they stay crisp in light, dark and on mobile.</sub></p>
 
 <details>
 <summary><strong>📚 More projects</strong></summary>
@@ -135,7 +135,7 @@ Angular + TypeScript on the front, ASP.NET Core + SQL Server on the back.
 Assiut, Egypt (UTC+2) — comfortable working async with teams in EU and Gulf time zones.
 
 **Languages?**
-Arabic (native) and English (professional).
+English (professional).
 
 </details>
 
