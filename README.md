@@ -1,127 +1,81 @@
-<h1 align="center">Hi, I'm Moataz Mohammed</h1>
-<h3 align="center">Full-Stack .NET Developer</h3>
-
 <p align="center">
-  Passionate about building scalable web applications, clean backend architectures, and modern full-stack experiences.
+  <img src="assets/full-02/hero.svg" alt="Engineering spec sheet for Moataz Mohammed, full-stack .NET developer" width="100%" />
 </p>
 
----
+# SPEC-02 · Moataz Mohammed
 
-## Current Focus
+**Document type:** Developer specification · **Revision:** 2026 · **Location:** Assiut, Egypt (remote, worldwide) · **Status:** Available for freelance and full-time work
 
-- Building scalable backend systems with ASP.NET Core
-- Designing clean and maintainable architectures
-- Improving system design and database optimization skills
-- Exploring modern frontend ecosystems with React and Next.js
-- Working on freelance and personal products
+## 1. Overview
 
----
+A full-stack .NET developer who designs systems the way engineers draw them: boundaries first, data flow second, interface last — then ships all three. Two years of production work, 11 projects, and a freelance practice running since March 2026.
 
-## Tech Stack
+## 2. System architecture
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,react,nextjs,angular,ts,js,postgres,mysql,redis,docker,git" />
-</p>
+```text
+┌─────────────┐   ┌──────────────────┐   ┌─────────────────┐
+│  Angular /  │──▶│  ASP.NET Core    │──▶│  SQL Server /   │
+│  Next.js UI │   │  Web API         │   │  PostgreSQL     │
+└─────────────┘   │  EF Core · JWT   │   └─────────────────┘
+                  │  SignalR · CQRS  │
+                  └────────┬─────────┘
+                           ▼
+                  Docker · Azure · VPS
+```
 
----
+## 3. Technical specification
 
-## Interests & Focus
+| Layer | Specification |
+| --- | --- |
+| Languages | C#, TypeScript, JavaScript, SQL |
+| Back end | ASP.NET Core, Web API, EF Core, SignalR |
+| Front end | Angular, React, Next.js, Tailwind CSS |
+| Data | SQL Server, PostgreSQL |
+| Architecture | Clean Architecture, CQRS / MediatR, REST |
+| Security | JWT auth, role-based access, hardening |
+| Delivery | Docker, Azure, VPS, caching, SEO, analytics |
 
-<table>
-<tr>
-<td valign="top" width="50%">
+## 4. Deployed modules (projects)
 
-### Backend & Architecture
+| Module | Function |
+| --- | --- |
+| **Mostashar** (2026) | AI legal marketplace — intake, matching, multi-role accounts |
+| **Academix LMS** (2026) | Courses, enrolment, progress tracking — [source](https://github.com/JinxX404/Learning_Management_System_LMS) |
+| **BookNest** (2025) | Bookstore catalogue, cart, checkout |
+| **Smart Exam** (2026) | Timed exams and question banks — [source](https://github.com/JinxX404/ITI-examination-system) |
+| **JobTracker AI** (2026) | AI-assisted application tracking |
+| **Freelance Brain** (2026) | Knowledge system for freelance operations |
+| **Blog + Admin CMS** (2026) | Publishing platform with custom admin |
+| **Client sites** (2026) | Rainbow Kidz, Power Saving Systems, Lamsa Printing, Takamul Security — bilingual, deployed, search-ready |
+| **SmartCourt / E-Commerce** | Public C# and commerce code on [GitHub](https://github.com/JinxX404?tab=repositories) |
 
-I enjoy building backend systems that are clean, scalable, and maintainable.
+Full module documentation: [moatazz.site/#projects](https://moatazz.site/#projects)
 
-Areas I focus on:
-- API architecture
-- Authentication systems
-- Database design
-- System scalability
-- Performance optimization
-- Real-time communication
+## 5. Performance data
 
-</td>
+```yaml
+projects_shipped: 11
+experience_years: 2+
+happy_clients: 5+
+gpa: 3.74          # ranked 4th, B.Sc. IT (EELU)
+iti_program: 9 months, full-stack .NET
+freelance_since: 2026-03
+```
 
-<td valign="top" width="50%">
+## 6. Certifications & training
 
-### Product Development
+- **ITI** — Professional Training Program, Full-Stack .NET (Oct 2025 – Aug 2026)
+- **DEPI** — Digital Egypt Pioneers Initiative, .NET Development (Jun – Dec 2025)
+- **B.Sc. Information Technology** — Egyptian E-Learning University (2021 – 2025)
 
-I like turning ideas into polished full-stack products with strong user and developer experiences.
+## 7. Interfaces (contact)
 
-Projects I enjoy building:
-- SaaS applications
-- CMS platforms
-- Dashboards & admin panels
-- Learning platforms
-- Developer tools
-- Modern web applications
+| Interface | Endpoint |
+| --- | --- |
+| Portfolio | [moatazz.site](https://moatazz.site) |
+| Email | [moatazmuhammedmuhammed@gmail.com](mailto:moatazmuhammedmuhammed@gmail.com) |
+| LinkedIn | [linkedin.com/in/moatazxi](https://www.linkedin.com/in/moatazxi) |
+| WhatsApp | [+20 11 3378 9572](https://wa.me/201133789572) |
+| LeetCode | [moatazxi7](https://leetcode.com/u/moatazxi7/) |
 
-</td>
-</tr>
-</table>
-
----
-
-## Selected Projects
-
-### Learning Management System
-
-Full-stack LMS built with ASP.NET Core MVC and SQL Server.
-
-Features included role-based access control, grading workflows, dashboards, and advanced reporting.
-
----
-
-### BookNest
-
-A scalable Goodreads-inspired backend platform built using Django, PostgreSQL, Redis, and Docker.
-
-Focused on API architecture, caching, and background processing.
-
----
-
-### Portfolio Platform + CMS
-
-Modern portfolio system with a custom admin dashboard and dynamic content management.
-
-Built using React, Supabase, PostgreSQL, and Tailwind CSS.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JinxX404&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JinxX404&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JinxX404&theme=tokyonight" />
-</p>
-
----
-
-## Find Me Around The Web
-
-<p align="center">
-  <a href="mailto:moatazmuhammedmuhammed@gmail.com">Email</a>
-  ·
-  <a href="https://moatazportfolio.netlify.app">Portfolio</a>
-  ·
-  <a href="https://github.com/JinxX404">GitHub</a>
-  ·
-  <a href="https://linkedin.com/in/moatazxi">LinkedIn</a>
-  ·
-  <a href="https://mostaql.com/u/MoatazXI">Mostaql</a>
-  ·
-  <a href="https://drive.google.com/drive/folders/1CYf_oAuxTtmq6G5aWUlogR9KsP7o4Ikv?usp=sharing">Resume</a>
-</p>
-
----
-
-<p align="center">
-  <sub>Focused on growth, consistency, and building better software.</sub>
-</p>
+<sub>SPEC-02 · Drawn on paper, ink, and orange. Tolerances: none — it either ships or it doesn't.</sub>
