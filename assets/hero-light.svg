@@ -46,7 +46,7 @@
       <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" begin="0.5s" dur="3.4s" repeatCount="indefinite"/><rect x="200" y="334" width="92" height="40" rx="20" fill="#ff6b35"/><text x="246" y="361" text-anchor="middle" fill="#ffffff">.NET</text></g>
       <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" begin="1s" dur="3.4s" repeatCount="indefinite"/><rect x="306" y="334" width="140" height="40" rx="20" fill="#0e9594"/><text x="376" y="361" text-anchor="middle" fill="#ffffff">TypeScript</text></g>
       <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" begin="1.5s" dur="3.4s" repeatCount="indefinite"/><rect x="460" y="334" width="104" height="40" rx="20" fill="#ffffff" stroke="#e5c9a6" stroke-width="2"/><text x="512" y="361" text-anchor="middle" fill="#14213d">SQL</text></g>
-      g>
+    </g>
     <g>
       <rect x="828" y="96" width="304" height="272" rx="20" fill="#14213d"/>
       <path d="M828 116 a20 20 0 0 1 20-20 h264 a20 20 0 0 1 20 20 v24 h-304 z" fill="#1d2c4d"/>
