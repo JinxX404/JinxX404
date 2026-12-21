@@ -59,12 +59,12 @@
     <path d="M1010 304V196M940 210h170M1010 196l100 14M1078 210v34" fill="none"/>
     <rect x="1062" y="244" width="32" height="24" fill="#f59e0b" stroke="none"/>
   </g>
-  <path d="M0 442h1200v42c0 20-16 36-36 36H36c-20 0-36-16-36-36z" fill="url(#river)"/>
+  <g><rect x="64" y="390" width="150" height="40" rx="20" fill="#1c1917"/><text x="139" y="416" text-anchor="middle" class="t" font-size="15" font-weight="750" style="fill:#fef3c7">EST. ASSIUT</text><rect x="228" y="390" width="196" height="40" rx="20" fill="#0f766e"/><text x="326" y="416" text-anchor="middle" class="t" font-size="15" font-weight="750" style="fill:#ecfdf5">OPEN TO WORK</text><rect x="438" y="390" width="200" height="40" rx="20" fill="#fffbeb"/><text x="538" y="416" text-anchor="middle" class="t" font-size="15" font-weight="750">REMOTE WORLDWIDE</text></g><path d="M0 442h1200v42c0 20-16 36-36 36H36c-20 0-36-16-36-36z" fill="url(#river)"/>
   <g fill="none" stroke="#ccfbf1" stroke-width="5" stroke-linecap="round" opacity=".85">
     <path class="flow" d="M30 466h360"/><path class="flow" d="M470 486h430" style="animation-delay:-1s"/><path class="flow" d="M830 462h330" style="animation-delay:-1.8s"/>
   </g>
   <g class="boat">
     <path d="M150 452l26 22h92l24-22z" fill="#78350f"/><path d="M222 452v-44l40 44z" fill="#fffbeb"/><path d="M214 452v-36l-30 36z" fill="#fde68a"/>
   </g>
-  <text x="64" y="500" class="mono" font-size="15" fill="#ecfdf5">NILE LINE - ASSIUT, EGYPT - NEXT STOP: YOUR TEAM</text>
+  <text x="64" y="500" class="t" font-size="15" font-weight="700" style="fill:#ecfdf5">NILE LINE - ASSIUT, EGYPT - NEXT STOP: YOUR TEAM</text>
 </svg>
