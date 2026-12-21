@@ -1,141 +1,179 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Moataz Mohammed - Full-Stack .NET Developer" src="assets/hero-light.svg" width="100%">
+  <img alt="Moataz Mohammed — Full-Stack Developer, Cairo. I build learning, commerce and booking platforms." src="assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
-  <a href="#terminal">Terminal</a> ·
-  <a href="#projects">Projects</a> ·
-  <a href="#skills">Skills</a> ·
-  <a href="#architecture">Architecture</a> ·
-  <a href="docs/README.md">Docs</a> ·
-  <a href="#contact">Contact</a>
-</p>
-
-<p align="center">
-  <a href="https://moatazz.site/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/moatazxi/">LinkedIn</a> ·
+  <a href="https://moatazz.site"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/moatazxi">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/MoatazXI">LeetCode</a> ·
   <a href="https://mostaql.com/u/MoatazXI">Mostaql</a> ·
-  <a href="https://leetcode.com/u/MoatazXI/">LeetCode</a> ·
-  <a href="mailto:moatazmuhammedmuhammed@gmail.com">Email</a>
+  <a href="mailto:moatazmuhammedmuhammed@gmail.com">Email</a> ·
+  <a href="#featured-work">Work</a> ·
+  <a href="#-بالعربي">بالعربي</a>
 </p>
 
-> **Demo only - `demo/readme-2027`.** A merged A+B+C concept: **A** paper/orange editorial hero, **B** terminal, **C** docs structure. Opened as a pull request for preview; not merged to `main`.
+> **I turn business rules into software people actually use** — booking courts, teaching courses, selling products, grading exams.
+> Angular on the front, ASP.NET Core on the back, SQL Server underneath, clean architecture throughout.
 
-## Terminal
+## 👋 About
 
-```bash
-$ whoami
-moataz-mohammed  # Full-Stack .NET Developer, Cairo, Egypt
+I'm **Moataz Mohammed** (معتز محمد), a full-stack developer from **Cairo, Egypt** 🇪🇬 and an EELU graduate. I build complete products end to end: database schema, API, UI, auth, payments and deployment — then I keep shipping.
 
-$ cat focus.txt
-ASP.NET Core backends · clean architecture · React frontends
-
-$ ls projects/
-LMS/  SmartCourt/  E-Commerce/  BookNest/  Portfolio/
-
-$ echo $STATUS
-Open to freelance work and full-time opportunities
-```
-
-## Docs
-
-This profile is organised like documentation - start here, go deeper in [`docs/`](docs/README.md):
-
-| Page | What you will find |
-| --- | --- |
-| [docs/README.md](docs/README.md) | Index and reading order |
-| [docs/projects.md](docs/projects.md) | Selected work, stacks, and links |
-| [docs/architecture.md](docs/architecture.md) | How I structure full-stack apps |
-
-```text
-JinxX404/
-|-- README.md            # you are here
-|-- assets/
-|   |-- hero-light.svg   # paper/orange hero (light)
-|   `-- hero-dark.svg    # paper/orange hero (dark)
-`-- docs/
-    |-- README.md
-    |-- projects.md
-    `-- architecture.md
-```
-
-## Projects
-
-| Project | What it is | Stack | Link |
-| --- | --- | --- | --- |
-| **Learning Management System** | Courses, enrolment, and role-based access for admins, instructors, and students | ASP.NET MVC, C#, SQL Server, EF Core, Identity | [Repository](https://github.com/JinxX404/Learning_Management_System_LMS) |
-| **SmartCourt** | Court booking / management system | C#, .NET | [Repository](https://github.com/JinxX404/SmartCourt) |
-| **E-Commerce** | Storefront and ordering flow | ASP.NET Core, C# | [Repository](https://github.com/JinxX404/E-Commerce) |
-| **ITI Examination System** | Exams, questions, and results | SQL, C# | [Repository](https://github.com/JinxX404/ITI-examination-system) |
-| **BookNest** | Book platform with caching and containerised services | Django, PostgreSQL, Redis, Docker | See [docs/projects.md](docs/projects.md) |
-| **Personal Portfolio + CMS** | Portfolio with an admin CMS for content | React, Supabase, PostgreSQL, Tailwind CSS | [Live site](https://moatazz.site/) · [Repository](https://github.com/JinxX404/My-Personal-Portfolio) |
-
-More experiments: [linkly](https://github.com/JinxX404/linkly) · [Problem Solving Solutions](https://github.com/JinxX404/ProblemSolving_Solutions) · [All repositories](https://github.com/JinxX404?tab=repositories)
-
-## Skills
-
-<p>
-  <img alt="C#" src="https://img.shields.io/badge/C%23-EA580C?style=flat-square&logo=csharp&logoColor=white">
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-EA580C?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-EA580C?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-EA580C?style=flat-square&logo=react&logoColor=white">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-EA580C?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-EA580C?style=flat-square&logo=angular&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-EA580C?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-EA580C?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-EA580C?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-EA580C?style=flat-square&logo=mysql&logoColor=white">
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-EA580C?style=flat-square&logo=redis&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-EA580C?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-EA580C?style=flat-square&logo=git&logoColor=white">
-</p>
-
-| Area | Tools |
-| --- | --- |
-| Backend | C#, ASP.NET Core / MVC, EF Core, Identity, REST APIs, Django, Node.js |
-| Frontend | React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS |
-| Data | SQL Server, PostgreSQL, MySQL, Redis, Supabase |
-| Workflow | Git, GitHub, Docker, Swagger / OpenAPI |
-
-## Architecture
-
-```mermaid
-flowchart LR
-  UI["React / Razor UI"] --> API["ASP.NET Core API"]
-  API --> AUTH["Identity / Auth"]
-  API --> SVC["Application services"]
-  SVC --> EF["EF Core"]
-  EF --> DB[("SQL Server / PostgreSQL")]
-  SVC --> CACHE[("Redis cache")]
-  API --> DOCS["Swagger / OpenAPI"]
-```
-
-Thin controllers, business rules in services, DTOs at the boundary, and a database I can explain query by query. Details in [docs/architecture.md](docs/architecture.md).
+- 🔭 **Currently:** growing [SmartCourt](https://github.com/JinxX404/SmartCourt), a court-booking platform
+- 🌱 **Learning in public:** problem solving on [LeetCode](https://leetcode.com/u/MoatazXI), one pattern at a time
+- 💬 **Ask me about:** Angular architecture, ASP.NET Core APIs, EF Core, and booking/scheduling logic
+- ⚡ **Fun fact:** this profile's stats and snake are generated by workflows in this repo — no third-party card services
 
 <details>
-<summary><strong>بالعربية - نبذة سريعة</strong></summary>
+<summary><strong>🖥️ <code>whoami</code> — the terminal version</strong></summary>
 
-<div dir="rtl" lang="ar">
+```text
+$ whoami
+Moataz Mohammed — Full-Stack Developer (Cairo, UTC+2)
 
-أنا معتز محمد، مطوّر ويب متكامل (Full-Stack) متخصص في ‎.NET‎ من القاهرة، مصر. أبني تطبيقات ويب نظيفة وقابلة للتوسع باستخدام ‎ASP.NET Core‎ و‎React‎ وقواعد بيانات ‎SQL Server‎ و‎PostgreSQL‎. أهتم بالهندسة النظيفة وتجربة مستخدم واضحة، وأنا متاح للعمل الحر والفرص الوظيفية.
+$ stack --daily
+Angular · TypeScript · ASP.NET Core · C# · SQL Server · EF Core
 
-- الموقع الشخصي: [moatazz.site](https://moatazz.site/)
-- البريد الإلكتروني: [moatazmuhammedmuhammed@gmail.com](mailto:moatazmuhammedmuhammed@gmail.com)
+$ values
+ship real products > collect certificates
+clean architecture > clever hacks
+measure, then refactor
 
-</div>
+$ status
+open to build — freelance & product work
+```
 
 </details>
 
-## Contact
+<details>
+<summary><strong>⚡ How I work — architecture decisions I keep making</strong></summary>
 
-- Portfolio: [moatazz.site](https://moatazz.site/)
-- Email: [moatazmuhammedmuhammed@gmail.com](mailto:moatazmuhammedmuhammed@gmail.com)
-- LinkedIn: [linkedin.com/in/moatazxi](https://www.linkedin.com/in/moatazxi/)
-- Mostaql: [mostaql.com/u/MoatazXI](https://mostaql.com/u/MoatazXI)
-- LeetCode: [leetcode.com/u/MoatazXI](https://leetcode.com/u/MoatazXI/)
+- **Thin controllers, fat services.** Business rules live in a service layer; controllers only translate HTTP.
+- **Repository + unit of work** over EF Core, so data access is testable and swappable.
+- **DTOs at every boundary.** Entities never leak to the client; validation happens before the service layer.
+- **Booking logic is a state machine,** not a pile of `if`s — slots, holds, confirmations and cancellations are explicit states.
+- **Auth first, features second.** Roles and permissions are designed with the schema, not bolted on later.
+- **Document the why.** Every repo gets a README that explains decisions, not just setup steps.
+
+</details>
+
+<details>
+<summary><strong>🧰 Toolbox</strong></summary>
+
+**Frontend** — `Angular` `TypeScript` `RxJS` `HTML/CSS` `Bootstrap` `Tailwind`
+
+**Backend** — `ASP.NET Core` `C#` `Web API` `EF Core` `SignalR` `JWT`
+
+**Data** — `SQL Server` `PostgreSQL` `Redis`
+
+**Workflow** — `Git` `GitHub Actions` `Docker` `Postman` `Swagger`
+
+</details>
+
+## 🚀 Featured work
+
+<p align="center">
+  <a href="https://github.com/JinxX404/SmartCourt"><img src="assets/projects/smartcourt.svg" width="400" alt="SmartCourt — court booking platform"></a>
+  <a href="https://github.com/JinxX404/Learning_Management_System_LMS"><img src="assets/projects/lms.svg" width="400" alt="Learning Management System"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JinxX404/E-Commerce"><img src="assets/projects/ecommerce.svg" width="400" alt="E-Commerce platform"></a>
+  <a href="https://github.com/JinxX404/ITI-examination-system"><img src="assets/projects/examination.svg" width="400" alt="ITI Examination System"></a>
+</p>
+
+<p align="center"><sub>Tap a card to open the repo. Cards are hand-built SVGs in <a href="assets/projects">assets/projects</a> — they stay crisp in light, dark and on mobile.</sub></p>
+
+<details>
+<summary><strong>📚 More projects</strong></summary>
+
+- **[BookNest](https://github.com/JinxX404/BookNest_fullstack)** — full-stack bookstore with catalog, cart and orders
+- **[linkly](https://github.com/JinxX404/linkly)** — link-in-bio pages, built fast and clean
+- **[Personal Portfolio](https://github.com/JinxX404/My-Personal-Portfolio)** — the site behind [moatazz.site](https://moatazz.site)
+- **[Problem Solving](https://github.com/JinxX404/ProblemSolving_Solutions)** — LeetCode & competitive-programming solutions in C#
+
+</details>
+
+## 📊 GitHub, self-owned
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img alt="GitHub stats generated in this repo" src="assets/stats-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JinxX404/JinxX404/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JinxX404/JinxX404/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake eating my GitHub graph" src="https://raw.githubusercontent.com/JinxX404/JinxX404/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+<p align="center"><sub>Public contributions only. Both cards refresh daily via <a href=".github/workflows/stats.yml">stats.yml</a> + <a href="scripts/generate_stats.py">generate_stats.py</a> and <a href=".github/workflows/snake.yml">snake.yml</a> — owned by this repo, not a badge service.</sub></p>
+
+<details>
+<summary><strong>🎯 2027 roadmap</strong></summary>
+
+- [ ] SmartCourt v2 — online payments and recurring bookings
+- [ ] Open-source an Angular + ASP.NET Core starter with clean architecture
+- [ ] Keep the problem-solving streak alive on LeetCode
+- [ ] Contribute to the tools I use every day
+- [ ] Write bilingual (EN/AR) notes on building products from Cairo
+
+</details>
+
+<details>
+<summary><strong>❓ FAQ</strong></summary>
+
+**Are you available for work?**
+Yes — freelance and product work. Fastest route: [email](mailto:moatazmuhammedmuhammed@gmail.com) or [Mostaql](https://mostaql.com/u/MoatazXI).
+
+**What's your core stack?**
+Angular + TypeScript on the front, ASP.NET Core + SQL Server on the back.
+
+**Where are you based?**
+Cairo, Egypt (UTC+2) — comfortable working async with teams in EU and Gulf time zones.
+
+**Languages?**
+Arabic (native) and English (professional). This profile is bilingual on purpose — scroll down. 👇
+
+</details>
 
 ---
 
-<p align="center"><sub>Demo README on <code>demo/readme-2027</code> - paper, orange, and a terminal. Not merged.</sub></p>
+## 🌍 بالعربي
+
+<div dir="rtl" align="right">
+
+أهلاً! أنا **معتز محمد**، مطوّر ويب متكامل (Full-Stack) من **القاهرة، مصر** 🇪🇬 وخريج الجامعة المصرية للتعلم الإلكتروني الأهلية (EELU). أبني منتجات كاملة من البداية للنهاية: قاعدة البيانات، والـ API، وواجهة المستخدم، وتسجيل الدخول والصلاحيات، والدفع، والنشر.
+
+- 🔭 **أعمل حالياً على:** [SmartCourt](https://github.com/JinxX404/SmartCourt) — منصة لحجز الملاعب وإدارة المواعيد
+- 🛠️ **أدواتي اليومية:** Angular وTypeScript في الواجهة، وASP.NET Core وSQL Server في الخلفية
+- 💬 **اسألني عن:** معمارية Angular، وبناء APIs بـ ASP.NET Core، ومنطق الحجز والجدولة
+- ⚡ **معلومة سريعة:** إحصائيات هذه الصفحة وثعبان المساهمات يتم توليدهما تلقائياً من داخل هذا المستودع نفسه
+
+<details>
+<summary><strong>🎯 أهدافي في 2027</strong></summary>
+
+- إطلاق النسخة الثانية من SmartCourt مع الدفع الإلكتروني والحجوزات المتكررة
+- نشر قالب مفتوح المصدر يجمع Angular مع ASP.NET Core بمعمارية نظيفة
+- الاستمرار في حل المسائل البرمجية على LeetCode
+- كتابة مقالات تقنية بالعربية والإنجليزية عن بناء المنتجات من القاهرة
+
+</details>
+
+**متاح للعمل الحر وبناء المنتجات** — تواصل معي عبر [البريد الإلكتروني](mailto:moatazmuhammedmuhammed@gmail.com) أو [مستقل](https://mostaql.com/u/MoatazXI).
+
+</div>
+
+---
+
+<p align="center">
+  <strong>Let's build something people actually use.</strong><br>
+  <a href="https://moatazz.site">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/moatazxi">LinkedIn</a> ·
+  <a href="mailto:moatazmuhammedmuhammed@gmail.com">moatazmuhammedmuhammed@gmail.com</a>
+</p>
+
+<p align="center"><sub>⬆ <a href="#">Back to top</a> · Design notes live in <a href="docs/README.md">docs/</a></sub></p>
