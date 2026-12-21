@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Build it once. Build it right.">
+  <rect width="1200" height="460" fill="#F7F0E4"/>
+  <circle cx="1050" cy="80" r="190" fill="#E85D1F" opacity="0.16"/>
+  <circle cx="1050" cy="80" r="120" fill="#E85D1F" opacity="0.2"/>
+  <text x="600" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" letter-spacing="5" fill="#E85D1F">MOATAZ MOHAMMED · ASSIUT, EGYPT</text>
+  <text x="600" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="82" fill="#1A1714">Build it once.</text>
+  <text x="600" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="82" fill="#1A1714">Build it <tspan fill="#E85D1F">right.</tspan></text>
+  <text x="600" y="352" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#3A332B">Full-stack .NET products, brief to launch.</text>
+  <rect x="430" y="382" width="340" height="52" rx="26" fill="#1A1714"/>
+  <text x="600" y="417" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#F7F0E4">11 PROJECTS SHIPPED</text>
+</svg>
