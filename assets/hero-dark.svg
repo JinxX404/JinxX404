@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Moataz Mohammed - Full-Stack .NET Developer">
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#2E2620" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="360" rx="24" fill="#161210"/><rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<rect x="0" y="0" width="14" height="360" fill="#F97316"/>
+<circle cx="1052" cy="72" r="118" fill="none" stroke="#F97316" stroke-width="2" stroke-dasharray="6 10" opacity="0.6"/>
+<circle cx="1052" cy="72" r="72" fill="#2A1A10" stroke="#F97316" stroke-width="2"/>
+<text x="1052" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="52" font-weight="700" fill="#FB923C">&lt;/&gt;</text>
+<text x="64" y="74" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" letter-spacing="4" fill="#FB923C">DEMO / README-2027 - CAIRO, EGYPT</text>
+<text x="60" y="152" font-family="Georgia,serif" font-size="74" font-weight="700" fill="#FFF7E8">Moataz Mohammed</text>
+<rect x="64" y="176" width="88" height="6" rx="3" fill="#F97316"/>
+<text x="64" y="224" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" fill="#E7E5E4">Full-Stack .NET Developer</text>
+<text x="64" y="262" font-family="Georgia,serif" font-size="23" font-style="italic" fill="#A8A29E">Building clean, scalable web apps - from API to interface.</text>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" fill="#FDBA74">
+<rect x="64" y="292" width="118" height="38" rx="19" fill="#1F1A17" stroke="#7C2D12"/><text x="123" y="317" text-anchor="middle">ASP.NET</text>
+<rect x="196" y="292" width="118" height="38" rx="19" fill="#1F1A17" stroke="#7C2D12"/><text x="255" y="317" text-anchor="middle">React</text>
+<rect x="328" y="292" width="150" height="38" rx="19" fill="#1F1A17" stroke="#7C2D12"/><text x="403" y="317" text-anchor="middle">PostgreSQL</text>
+<rect x="492" y="292" width="118" height="38" rx="19" fill="#EA580C"/><text x="551" y="317" text-anchor="middle" fill="#FFFFFF">$ whoami</text></g>
+<text x="1136" y="326" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#78716C">JinxX404 - paper + orange</text>
+</svg>
