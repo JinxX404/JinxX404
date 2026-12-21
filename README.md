@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Moataz Mohammed — Full-Stack Developer, Cairo. I build learning, commerce and booking platforms." src="assets/hero-light.svg" width="100%">
+  <img alt="Moataz Mohammed — Full-Stack Developer, Assiut, Egypt. I build learning, commerce and booking platforms." src="assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -10,8 +10,7 @@
   <a href="https://leetcode.com/u/MoatazXI">LeetCode</a> ·
   <a href="https://mostaql.com/u/MoatazXI">Mostaql</a> ·
   <a href="mailto:moatazmuhammedmuhammed@gmail.com">Email</a> ·
-  <a href="#featured-work">Work</a> ·
-  <a href="#-بالعربي">بالعربي</a>
+  <a href="#featured-work">Work</a>
 </p>
 
 > **I turn business rules into software people actually use** — booking courts, teaching courses, selling products, grading exams.
@@ -19,7 +18,7 @@
 
 ## 👋 About
 
-I'm **Moataz Mohammed** (معتز محمد), a full-stack developer from **Cairo, Egypt** 🇪🇬 and an EELU graduate. I build complete products end to end: database schema, API, UI, auth, payments and deployment — then I keep shipping.
+I'm **Moataz Mohammed**, a full-stack developer from **Assiut, Egypt** 🇪🇬 and an EELU graduate. I build complete products end to end: database schema, API, UI, auth, payments and deployment — then I keep shipping.
 
 - 🔭 **Currently:** growing [SmartCourt](https://github.com/JinxX404/SmartCourt), a court-booking platform
 - 🌱 **Learning in public:** problem solving on [LeetCode](https://leetcode.com/u/MoatazXI), one pattern at a time
@@ -31,7 +30,7 @@ I'm **Moataz Mohammed** (معتز محمد), a full-stack developer from **Cairo
 
 ```text
 $ whoami
-Moataz Mohammed — Full-Stack Developer (Cairo, UTC+2)
+Moataz Mohammed — Full-Stack Developer (Assiut, Egypt, UTC+2)
 
 $ stack --daily
 Angular · TypeScript · ASP.NET Core · C# · SQL Server · EF Core
@@ -119,7 +118,7 @@ open to build — freelance & product work
 - [ ] Open-source an Angular + ASP.NET Core starter with clean architecture
 - [ ] Keep the problem-solving streak alive on LeetCode
 - [ ] Contribute to the tools I use every day
-- [ ] Write bilingual (EN/AR) notes on building products from Cairo
+- [ ] Write notes on building products from Assiut, Egypt
 
 </details>
 
@@ -133,41 +132,15 @@ Yes — freelance and product work. Fastest route: [email](mailto:moatazmuhammed
 Angular + TypeScript on the front, ASP.NET Core + SQL Server on the back.
 
 **Where are you based?**
-Cairo, Egypt (UTC+2) — comfortable working async with teams in EU and Gulf time zones.
+Assiut, Egypt (UTC+2) — comfortable working async with teams in EU and Gulf time zones.
 
 **Languages?**
-Arabic (native) and English (professional). This profile is bilingual on purpose — scroll down. 👇
+Arabic (native) and English (professional).
 
 </details>
 
 ---
 
-## 🌍 بالعربي
-
-<div dir="rtl" align="right">
-
-أهلاً! أنا **معتز محمد**، مطوّر ويب متكامل (Full-Stack) من **القاهرة، مصر** 🇪🇬 وخريج الجامعة المصرية للتعلم الإلكتروني الأهلية (EELU). أبني منتجات كاملة من البداية للنهاية: قاعدة البيانات، والـ API، وواجهة المستخدم، وتسجيل الدخول والصلاحيات، والدفع، والنشر.
-
-- 🔭 **أعمل حالياً على:** [SmartCourt](https://github.com/JinxX404/SmartCourt) — منصة لحجز الملاعب وإدارة المواعيد
-- 🛠️ **أدواتي اليومية:** Angular وTypeScript في الواجهة، وASP.NET Core وSQL Server في الخلفية
-- 💬 **اسألني عن:** معمارية Angular، وبناء APIs بـ ASP.NET Core، ومنطق الحجز والجدولة
-- ⚡ **معلومة سريعة:** إحصائيات هذه الصفحة وثعبان المساهمات يتم توليدهما تلقائياً من داخل هذا المستودع نفسه
-
-<details>
-<summary><strong>🎯 أهدافي في 2027</strong></summary>
-
-- إطلاق النسخة الثانية من SmartCourt مع الدفع الإلكتروني والحجوزات المتكررة
-- نشر قالب مفتوح المصدر يجمع Angular مع ASP.NET Core بمعمارية نظيفة
-- الاستمرار في حل المسائل البرمجية على LeetCode
-- كتابة مقالات تقنية بالعربية والإنجليزية عن بناء المنتجات من القاهرة
-
-</details>
-
-**متاح للعمل الحر وبناء المنتجات** — تواصل معي عبر [البريد الإلكتروني](mailto:moatazmuhammedmuhammed@gmail.com) أو [مستقل](https://mostaql.com/u/MoatazXI).
-
-</div>
-
----
 
 <p align="center">
   <strong>Let's build something people actually use.</strong><br>
