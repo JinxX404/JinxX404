@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">The twin loop: brief, plan, build, verify, decide</title><desc id="desc">Animated workflow loop between a human and an agent twin.</desc>
+<defs><style>.t{font-family:Inter,ui-sans-serif,system-ui,sans-serif;fill:#fafaf9}.m{font-family:ui-monospace,Menlo,Consolas,monospace;fill:#a3e635}.dash{stroke-dasharray:7 10;animation:dash 2.2s linear infinite}.node{animation:node 3.6s ease-in-out infinite}@keyframes dash{to{stroke-dashoffset:-68}}@keyframes node{0%,100%{opacity:.75}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<rect width="1200" height="300" rx="30" fill="#0a0a0a"/>
+<text x="56" y="56" class="m" font-size="16" letter-spacing="4">THE TWIN LOOP - HUMAN IN THE LOOP, ALWAYS</text>
+<path class="dash" d="M150 168h900" stroke="#a3e635" stroke-width="4" stroke-linecap="round"/>
+<circle r="9" fill="#fb7185"><animateMotion dur="6s" repeatCount="indefinite" path="M150 168h900"/></circle>
+<g class="t" font-size="19" font-weight="800" text-anchor="middle">
+<circle class="node" cx="150" cy="168" r="44" fill="#fb7185"/><text x="150" y="176" fill="#1c1917">BRIEF</text>
+<circle class="node" cx="375" cy="168" r="44" fill="#052e16" stroke="#a3e635" stroke-width="3" style="animation-delay:-.9s"/><text x="375" y="176">PLAN</text>
+<circle class="node" cx="600" cy="168" r="44" fill="#052e16" stroke="#a3e635" stroke-width="3" style="animation-delay:-1.8s"/><text x="600" y="176">BUILD</text>
+<circle class="node" cx="825" cy="168" r="44" fill="#052e16" stroke="#a3e635" stroke-width="3" style="animation-delay:-2.7s"/><text x="825" y="176" font-size="16">VERIFY</text>
+<circle class="node" cx="1050" cy="168" r="44" fill="#fafaf9" style="animation-delay:-3.6s"/><text x="1050" y="176" fill="#1c1917" font-size="16">DECIDE</text></g>
+<g class="t" font-size="15" text-anchor="middle" fill-opacity=".8"><text x="150" y="248">human sets the goal</text><text x="375" y="248">agent drafts the route</text><text x="600" y="248">code, data, interface</text><text x="825" y="248">tests and evidence</text><text x="1050" y="248">human approves</text></g>
+</svg>
