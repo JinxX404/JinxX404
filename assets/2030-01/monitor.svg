@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">MOATAZ OS system monitor</title><desc id="desc">Animated capability meters for backend, frontend, data and delivery.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".6" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<style>.t{font-family:Inter,ui-sans-serif,system-ui,sans-serif;fill:#f8fafc}.m{font-family:ui-monospace,Menlo,Consolas,monospace;fill:#bae6fd}.bar{transform-origin:330px 0;animation:bar 4.6s ease-in-out infinite}.pulse{animation:p 2.2s ease-in-out infinite}@keyframes bar{0%,100%{transform:scaleX(.72)}50%{transform:scaleX(1)}}@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<rect width="1200" height="300" rx="30" fill="#0a1030"/><rect x="24" y="24" width="1152" height="252" rx="24" fill="#ffffff" opacity=".07" stroke="#bae6fd" stroke-opacity=".45"/>
+<circle class="pulse" cx="70" cy="66" r="9" fill="#34d399"/><text x="94" y="74" class="m" font-size="17" letter-spacing="3">SYSTEM MONITOR / ALL SERVICES HEALTHY</text>
+<g class="t" font-size="19" font-weight="700"><text x="70" y="128">Kernel - .NET APIs</text><text x="70" y="176">Interface - Angular</text><text x="70" y="224">Data - SQL + Postgres</text></g>
+<g><rect x="330" y="108" width="760" height="16" rx="8" fill="#ffffff" opacity=".14"/><rect class="bar" x="330" y="108" width="760" height="16" rx="8" fill="url(#g)"/>
+<rect x="330" y="156" width="760" height="16" rx="8" fill="#ffffff" opacity=".14"/><rect class="bar" x="330" y="156" width="700" height="16" rx="8" fill="url(#g)" style="animation-delay:-1.4s"/>
+<rect x="330" y="204" width="760" height="16" rx="8" fill="#ffffff" opacity=".14"/><rect class="bar" x="330" y="204" width="730" height="16" rx="8" fill="url(#g)" style="animation-delay:-2.8s"/></g>
+<text x="70" y="262" class="m" font-size="15">uptime: building since 2023 - location: Assiut, Egypt - mode: open to work</text>
+</svg>
