@@ -98,7 +98,7 @@ def render(theme, stats, points):
     <text x="96" y="95" font-size="27" font-weight="700" fill="{c['ink']}">GitHub, self-owned</text>
     <text x="1130" y="95" text-anchor="end" font-size="18" fill="{c['muted']}">generated in this repo · {date.today().isoformat()}</text>
     {cells}
-    <polyline points="{points}" fill="none" stroke="{c['accent']}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1400" stroke-dashoffset="1400">
+    <polyline points="{points}" fill="none" stroke="{c['accent']}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1400" stroke-dashoffset="0">
       <animate attributeName="stroke-dashoffset" values="1400;0;0" keyTimes="0;0.55;1" dur="7s" repeatCount="indefinite"/>
     </polyline>
     <text x="70" y="300" font-size="17" fill="{c['muted']}">weekly contributions, last 12 months — no third-party card service</text>
