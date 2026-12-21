@@ -1,0 +1,45 @@
+# Generates the contribution snake (light + dark, brand colors) and
+# publishes it to the orphan `output` branch, so the profile README
+# never depends on a third-party image service at render time.
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, demo/readme-2027]
+    paths: [".github/workflows/snake.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%23ff6b35&color_dots=%23f0e4cf,%23ffe3c7,%23ffb703,%23ff6b35,%23c8501b
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ff8a5c&color_dots=%23161b22,%2326334d,%230e9594,%232dd4bf,%23a7f3ea
+
+      - name: Publish to the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q
+          git checkout -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "chore: update contribution snake"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
