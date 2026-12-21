@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Moataz Mohammed — Full-Stack Developer in Assiut, Egypt, brutalist design">
+<title>Moataz Mohammed — Full-Stack Developer (brutalist dark)</title><desc>Brutalist dark hero. Name fully visible, ship.ts wrapped inside panel, no skill pills.</desc>
+<defs><clipPath id="typeClip"><rect x="66" y="238" width="700" height="44"><animate attributeName="width" values="0;700;700;0" keyTimes="0;0.32;0.88;1" dur="11s" repeatCount="indefinite"/></rect></clipPath><clipPath id="tickerClip"><rect x="0" y="398" width="1200" height="42"/></clipPath></defs>
+<rect width="1200" height="440" fill="#0a0a0a"/><rect x="4" y="4" width="1192" height="432" fill="none" stroke="#ffffff" stroke-width="8"/>
+<rect x="852" y="112" width="296" height="272" fill="#ff4d00"/>
+<g font-family="ui-monospace, Consolas, monospace">
+<text x="68" y="56" font-size="18" font-weight="700" fill="#ffffff">MOATAZ@GITHUB:~/BRUTALIST</text>
+<text x="1132" y="56" text-anchor="end" font-size="18" font-weight="700" fill="#ffd400">OPEN TO BUILD</text>
+<rect x="64" y="92" width="430" height="42" fill="#ffd400" stroke="#ffffff" stroke-width="4"/>
+<text x="80" y="121" font-size="20" font-weight="700" letter-spacing="2" fill="#000000">ASSIUT, EGYPT — EST. 2027</text>
+<text x="64" y="202" font-size="56" font-weight="700" fill="#ffffff">MOATAZ MOHAMMED</text>
+<path d="M68 220 H712" stroke="#ffd400" stroke-width="10"/>
+<g clip-path="url(#typeClip)"><text x="68" y="272" font-size="24" font-weight="700" fill="#ffffff">I build learning, commerce &amp; booking platforms.</text></g>
+<text x="68" y="316" font-size="21" fill="#cccccc">Angular · ASP.NET Core · SQL Server</text>
+<text x="68" y="350" font-size="21" fill="#cccccc">Clean architecture, real products.</text>
+<g><rect x="836" y="96" width="296" height="272" fill="#161616" stroke="#ffffff" stroke-width="4"/><rect x="836" y="96" width="296" height="44" fill="#ffd400"/>
+<text x="1112" y="125" text-anchor="end" font-size="16" font-weight="700" fill="#000000">ship.ts</text>
+<g font-size="16"><text x="862" y="176" fill="#ffd400">const dev = {</text><text x="886" y="204" fill="#ffffff">stack: ["Angular",</text><text x="910" y="230" fill="#ffffff">"ASP.NET Core"],</text><text x="886" y="258" fill="#ffffff">focus: "real products",</text><text x="886" y="286" fill="#7ee2b8">ships: true</text><text x="862" y="314" fill="#ffd400">};</text></g>
+<text x="1072" y="341" text-anchor="middle" font-size="20" font-weight="700" fill="#ffd400">&lt;/&gt;</text></g>
+<g clip-path="url(#tickerClip)"><rect x="0" y="398" width="1200" height="42" fill="#ffd400"/><text y="427" font-size="19" font-weight="700" letter-spacing="3" fill="#000000">BUILD. SHIP. MEASURE. REFACTOR. DOCUMENT. BUILD. SHIP. MEASURE. REFACTOR.<animateTransform attributeName="transform" type="translate" values="24 0;-560 0" dur="18s" repeatCount="indefinite"/></text></g>
+</g></svg>
