@@ -1,0 +1,43 @@
+# Regenerates assets/stats-light.svg + assets/stats-dark.svg from the
+# GitHub API (scripts/generate_stats.py) and commits them back, so the
+# profile stats are owned by this repo instead of a third-party service.
+name: Profile stats
+
+on:
+  schedule:
+    - cron: "41 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, demo/readme-2027]
+    paths: [".github/workflows/stats.yml", "scripts/generate_stats.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_stats.py
+
+      - name: Commit refreshed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-light.svg assets/stats-dark.svg
+          if git diff --cached --quiet; then
+            echo "Stats unchanged."
+          else
+            git commit -m "chore(readme): refresh self-owned stats"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
