@@ -7,9 +7,11 @@ $ whoami
 moataz-mohammed
 full-stack .NET developer
 $ pwd
-/egypt/assiut (remote: worldwide)
+/egypt/assiut
+remote: worldwide
 $ uptime
-2+ years · freelance since 2026-03
+2+ years building
+freelance since 2026-03
 ```
 
 ## `$ cat about.txt`
